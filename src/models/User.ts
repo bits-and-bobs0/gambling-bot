@@ -1,6 +1,6 @@
 import { BotError } from "../errors/BotError";
 
-/* Модель пользователя. Поля приватные, баланс меняется только черезdeposit/withdraw. */
+/* Модель пользователя. Поля приватные, баланс меняется только через deposit/withdraw. */
 export class User {
   constructor(
     private readonly _id: number, 
