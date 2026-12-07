@@ -46,7 +46,6 @@ Install, configure and run:
 git clone <repository-url>
 cd gambling-bot
 pnpm install
-cp .env.example .env     # then put your token into .env: BOT_TOKEN=123456:ABC...
 pnpm dev
 ```
 
