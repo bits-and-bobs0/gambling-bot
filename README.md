@@ -21,6 +21,7 @@ The code is split into layers, classes and interfaces: handlers (Telegram), serv
 |---|---|---|
 | 🪙 Coin flip (heads or tails) | 50% | x1.9 |
 | 📦 10 boxes (find the prize) | 10% | x9 |
+| ⚫🔴 Roulette | 48% or 2.7% | x2 or x36 |
 
 Start balance: 1000, minimum bet: 10, maximum single top-up: 100 000. All limits are constants in `src/config.ts`.
 
