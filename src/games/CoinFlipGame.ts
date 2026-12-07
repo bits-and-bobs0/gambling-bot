@@ -19,6 +19,6 @@ export class CoinFlipGame extends BaseGame {
     const outcome = this.random.nextInt(0, 1) === 0 ? "heads" : "tails";
     const outcomeText = outcome === "heads" ? "Выпал орёл!" : "Выпала решка!";
 
-    return outcome === choiceId ? this.win(bet, outcomeText) : this.lose(outcomeText);
+    return outcome === choiceId ? this.win(bet, outcomeText, this.multiplier) : this.lose(outcomeText);
   }
 }

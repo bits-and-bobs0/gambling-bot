@@ -22,6 +22,6 @@ export class BoxesGame extends BaseGame {
     const prizeBox = this.random.nextInt(1, BoxesGame.BOX_COUNT);
     const text = `Приз был в коробке №${prizeBox}`;
 
-    return String(prizeBox) === choiceId ? this.win(bet, text) : this.lose(text);
+    return String(prizeBox) === choiceId ? this.win(bet, text, this.multiplier) : this.lose(text);
   }
 }
