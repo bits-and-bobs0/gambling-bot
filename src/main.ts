@@ -13,6 +13,7 @@ import { SqliteGameHistoryRepository } from "./database/SqliteGameHistoryReposit
 import { BoxesGame } from "./games/BoxesGame";
 import { CoinFlipGame } from "./games/CoinFlipGame";
 import { RouletteGame } from "./games/RouletteGame";
+import { FruitSlotsGame } from "./games/FruitSlotsGame";
 import { GameRegistry } from "./games/GameRegistry";
 import { MathRandomGenerator } from "./games/MathRandomGenerator";
 import { GameService } from "./services/GameService";
@@ -30,7 +31,7 @@ async function main(): Promise<void> {
 
   // --- Игры ---
   const random = new MathRandomGenerator();
-  const registry = new GameRegistry([new CoinFlipGame(random), new BoxesGame(random), new RouletteGame(random)]);
+  const registry = new GameRegistry([new CoinFlipGame(random), new BoxesGame(random), new RouletteGame(random), new FruitSlotsGame(random)]);
 
   // --- Бизнес-логика ---
   const userService = new UserService(userRepository);

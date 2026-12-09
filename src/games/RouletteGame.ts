@@ -45,5 +45,5 @@ export class RouletteGame extends BaseGame {
         }
 
         return sectionWon === choiceId ? this.win(bet, text, multiplier) : this.lose(text)
-    }
+    }   
 }
